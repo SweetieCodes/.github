@@ -23,9 +23,9 @@
 <br/>
 <br/>
 
-<img src="https://img.shields.io/badge/hacks-7-ff9000?style=for-the-badge&labelColor=000000" alt="Hacks" />
+<img src="https://img.shields.io/badge/hacks-10-ff9000?style=for-the-badge&labelColor=000000" alt="Hacks" />
 &nbsp;&nbsp;
-<img src="https://img.shields.io/badge/won-2-ff9000?style=for-the-badge&labelColor=000000" alt="Won" />
+<img src="https://img.shields.io/badge/won-3-ff9000?style=for-the-badge&labelColor=000000" alt="Won" />
 &nbsp;&nbsp;
 
 <br/>
