@@ -17,7 +17,7 @@
 
 <br/>
 
-<h3>A gang of coders writing hacks. This org is the pasture.</h3>
+<h3>A dirty gang of coders writing hacks. This org is the pasture.</h3>
 
 <br/>
 <br/>
